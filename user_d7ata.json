@@ -1,0 +1,65 @@
+{
+    "7470214869": {
+        "templates": {},
+        "known_chats": {
+            "2431250947": "تبادل ملرر",
+            "1968310092": "تبادل بنين"
+        },
+        "broadcasting": {
+            "active": true,
+            "step": "awaiting_here",
+            "templates": [
+                {
+                    "text": "انضم وتفاعل ودز ✨\n\nhttps://t.me/oewusn"
+                }
+            ],
+            "interval": 31,
+            "groups": [],
+            "last_msg_id": [
+                1512
+            ],
+            "here_groups": []
+        },
+        "scheduling": {
+            "active": true,
+            "step": "awaiting_here",
+            "templates": [
+                {
+                    "text": "قناة توزيع حسابات انستا ويوزرات وحسابات تيكتوك \n\nhttps://t.me/+a7dZEJRkAlY3ODk0"
+                },
+                {
+                    "text": "قناة توزيع حسابات انستا \n\nhttps://t.me/+a7dZEJRkAlY3ODk0"
+                }
+            ],
+            "interval": 31,
+            "count": 31,
+            "last_msg_id": [
+                1500
+            ],
+            "here_groups": [
+                "2431250947",
+                "1968310092"
+            ]
+        },
+        "broadcast_status": {
+            "is_broadcasting": false,
+            "broadcast_type": "groups",
+            "sleep_time": 31,
+            "template_pattern": "1",
+            "groups": [
+                "channel:2431250947"
+            ],
+            "templates": [
+                {
+                    "text": "قناة توزيع حسابات انستا ويوزرات وحسابات تيكتوك \n\nhttps://t.me/+a7dZEJRkAlY3ODk0"
+                },
+                {
+                    "text": "قناة توزيع حسابات انستا \n\nhttps://t.me/+a7dZEJRkAlY3ODk0"
+                }
+            ],
+            "group_rotation": {
+                "2431250947": 3
+            }
+        }
+    }
+}
